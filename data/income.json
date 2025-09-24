@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1758738010.207295,
+    "date": "2025-09-24",
+    "category": "Freelance",
+    "description": "Python project",
+    "amount": 1000.0,
+    "currency": "USD",
+    "transaction_type": "income"
+  },
+  {
+    "id": 1758738064.110669,
+    "date": "2025-09-24",
+    "category": "Salary",
+    "description": "Sepember",
+    "amount": 7000.0,
+    "currency": "EUR",
+    "transaction_type": "income"
+  },
+  {
+    "id": 1758738150.346332,
+    "date": "2025-09-24",
+    "category": "Bonus",
+    "description": "New Year",
+    "amount": 1000.0,
+    "currency": "EUR",
+    "transaction_type": "income"
+  }
+]

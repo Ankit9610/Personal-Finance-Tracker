@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1758737962.151918,
+    "date": "2025-09-24",
+    "category": "Entertainment",
+    "description": "",
+    "amount": 80.0,
+    "currency": "EUR",
+    "transaction_type": "expense"
+  },
+  {
+    "id": 1758738046.974661,
+    "date": "2025-09-24",
+    "category": "Entertainment",
+    "description": "Fodd",
+    "amount": 200.0,
+    "currency": "EUR",
+    "transaction_type": "expense"
+  }
+]
